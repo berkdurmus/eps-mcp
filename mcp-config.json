@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "eps-fhir": {
+      "command": "node",
+      "args": ["./dist/index.js"],
+      "cwd": "./",
+      "env": {
+        "NODE_ENV": "production"
+      },
+      "capabilities": {
+        "tools": true,
+        "resources": true,
+        "prompts": true
+      },
+      "description": "NHS Electronic Prescription Service FHIR API integration",
+      "metadata": {
+        "name": "EPS MCP Server",
+        "version": "1.0.0",
+        "author": "EPS-MCP Team",
+        "homepage": "https://github.com/your-org/eps-mcp",
+        "tags": ["nhs", "eps", "fhir", "prescription", "healthcare"]
+      }
+    }
+  },
+  "global": {
+    "timeout": 30000,
+    "retries": 3,
+    "logLevel": "info"
+  }
+} 
